@@ -1,6 +1,0 @@
-print("MY NAME IS SWATI")
-print("I AM BTECH STUDENT")
-print("i am student at IES College of technology")
-print("I am from Bihar")
-print("i have complented my 10th and 12th fron Cbse board")
-print("i have completed my schooling from Cambridge Senior Secondary School")
